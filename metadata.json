@@ -1,0 +1,6 @@
+{
+  "name": "FamilyCare AI",
+  "description": "A privacy-first AI concierge that helps families manage medications, appointments, groceries, and important family events from a single intelligent platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

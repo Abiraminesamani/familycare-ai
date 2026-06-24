@@ -1,0 +1,221 @@
+{
+  "medications": [
+    {
+      "id": "med-1",
+      "member": "Grandma",
+      "name": "Metformin",
+      "dosage": "500mg",
+      "frequency": "Twice daily",
+      "times": ["08:00", "20:00"],
+      "instructions": "Take with breakfast and dinner. Do not crush. Helps control blood sugar levels.",
+      "refillDue": "2026-07-15",
+      "stock": 14,
+      "maxStock": 60,
+      "adherence": {
+        "2026-06-22_08:00": true,
+        "2026-06-22_20:00": true,
+        "2026-06-23_08:00": true
+      }
+    },
+    {
+      "id": "med-2",
+      "member": "Dad",
+      "name": "Lisinopril",
+      "dosage": "10mg",
+      "frequency": "Once daily",
+      "times": ["08:00"],
+      "instructions": "Take in the morning on an empty stomach. Monitor blood pressure weekly to check compliance.",
+      "refillDue": "2026-07-08",
+      "stock": 45,
+      "maxStock": 90,
+      "adherence": {
+        "2026-06-22_08:00": true,
+        "2026-06-23_08:00": false
+      }
+    },
+    {
+      "id": "med-3",
+      "member": "Mom",
+      "name": "Atorvastatin",
+      "dosage": "20mg",
+      "frequency": "Once daily",
+      "times": ["21:30"],
+      "instructions": "Take at bedtime. Avoid grapefruit juice as it increases active concentration.",
+      "refillDue": "2026-06-28",
+      "stock": 4,
+      "maxStock": 30,
+      "adherence": {
+        "2026-06-21_21:30": true,
+        "2026-06-22_21:30": true
+      }
+    }
+  ],
+  "appointments": [
+    {
+      "id": "app-1",
+      "member": "Grandma",
+      "name": "Diabetic Checkup",
+      "docName": "Dr. Ronald Aris (Endocrinology)",
+      "department": "Endocrinology & Diabetology",
+      "dateTime": "2026-06-25T10:30",
+      "location": "St. Jude Medical Clinic, Room 304",
+      "checklist": [
+        "Bring morning blood sugar log for past 4 weeks",
+        "Bring recent HbA1c blood test lab report",
+        "Ask about Grandma's recent mild evening fatigue",
+        "Request Metformin refill prescription"
+      ],
+      "travelNotes": "Taxicab scheduled through Medicare Transit. Pick-up at 09:50 AM. Bring wheeled walker.",
+      "notes": "Routine diabetic maintenance appointment. Ensure sleeves are loose for BP measurement."
+    },
+    {
+      "id": "app-2",
+      "member": "Dad",
+      "name": "Hypertension Monitoring",
+      "docName": "Dr. Sarah Lin (Cardiology)",
+      "department": "Family Medicine & Hypertension",
+      "dateTime": "2026-07-02T15:15",
+      "location": "Community Health Center, Block B",
+      "checklist": [
+        "Show home BP monitor logs (morning/night)",
+        "Ask if Lisinopril cough symptom is of concern",
+        "Verify if potassium supplements are recommended"
+      ],
+      "travelNotes": "Dad self-driving. 15 mins commute. Free parking in Block B deck.",
+      "notes": "Annual follow-up check for Dad. Bring home blood pressure monitor for calibration checking."
+    }
+  ],
+  "groceries": [
+    {
+      "id": "groc-1",
+      "name": "Organic Skimmed Milk",
+      "category": "Dairy & Eggs",
+      "quantity": "2 Cartons",
+      "autoReorder": true,
+      "stockLevel": "Low"
+    },
+    {
+      "id": "groc-2",
+      "name": "Avocados",
+      "category": "Produce",
+      "quantity": "5 units",
+      "autoReorder": false,
+      "stockLevel": "Medium"
+    },
+    {
+      "id": "groc-3",
+      "name": "Whole Wheat Bread",
+      "category": "Bakery",
+      "quantity": "1 loaf",
+      "autoReorder": true,
+      "stockLevel": "Full"
+    },
+    {
+      "id": "groc-4",
+      "name": "Atorvastatin 20mg (Prescription)",
+      "category": "Pharmacy & Health",
+      "quantity": "30 tablets refill",
+      "autoReorder": true,
+      "stockLevel": "Low"
+    },
+    {
+      "id": "groc-5",
+      "name": "Low-Sodium Chicken Broth",
+      "category": "Pantry & Grains",
+      "quantity": "3 packs",
+      "autoReorder": false,
+      "stockLevel": "Low"
+    },
+    {
+      "id": "groc-6",
+      "name": "Fresh Spinach",
+      "category": "Produce",
+      "quantity": "1 bag",
+      "autoReorder": false,
+      "stockLevel": "Medium"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-1",
+      "member": "Dad",
+      "name": "Dad's 54th Birthday",
+      "date": "2026-06-26",
+      "time": "18:00",
+      "type": "birthday",
+      "notes": "Plan a heart-healthy dinner together. Order diabetic-friendly low-sugar cheesecake from Special Treats Bakery."
+    },
+    {
+      "id": "evt-2",
+      "member": "Grandma",
+      "name": "Pneumococcal Vaccine Check",
+      "date": "2026-06-28",
+      "time": "11:00",
+      "type": "vaccination",
+      "notes": "Verify if Grandma's booster is fully updated at St. Jude Clinic."
+    }
+  ],
+  "mealPlans": [
+    {
+      "day": "Monday",
+      "breakfast": "Steel-cut oatmeal with chia seeds, sliced almonds, and blueberries.",
+      "lunch": "Mediterranean tuna salad with mixed greens, olive oil, and lemon dressing.",
+      "dinner": "Pan-seared salmon served with steamed broccoli and herbed brown rice.",
+      "snacks": "A handful of raw walnuts or half an apple.",
+      "dietaryFocus": "Diabetic-friendly & cholesterol balance (Omega-3 focus)"
+    },
+    {
+      "day": "Tuesday",
+      "breakfast": "Low-fat unsweetened Greek yogurt with fresh raspberries and a sprinkle of flaxseed.",
+      "lunch": "Quinoa power-bowl with black beans, roasted bell peppers, cucumbers, and avocado slices.",
+      "dinner": "Lean stir-fry turkey with fresh spinach, baby corn, celery, light soy sauce, and cauliflower rice.",
+      "snacks": "Celery sticks with 1 tbsp unsalted almond butter.",
+      "dietaryFocus": "High protein & extremely low glycemic index"
+    },
+    {
+      "day": "Wednesday",
+      "breakfast": "Two scrambled egg whites on whole-wheat toast with mashed avocado.",
+      "lunch": "Grilled chicken breast slice with baked garden vegetables and lettuce wrap.",
+      "dinner": "Baked lemon-herb cod fillet with roasted asparagus spears and quinoa side.",
+      "snacks": "A small bowl of fresh blueberries.",
+      "dietaryFocus": "Clean, light, easily digestible for seniors"
+    },
+    {
+      "day": "Thursday",
+      "breakfast": "Chia seed pudding made with unsweetened almond milk and unsweetened vanilla extract.",
+      "lunch": "Warm red lentil soup served with side salad and light viniagrette.",
+      "dinner": "Herb-roasted skinless chicken breast with small baked sweet potato and sautéed kale.",
+      "snacks": "Cucumber slices with hummus.",
+      "dietaryFocus": "High dietary fiber & low sodium limits"
+    },
+    {
+      "day": "Friday",
+      "breakfast": "Omelette with egg whites, fresh spinach, and tomatoes.",
+      "lunch": "Whole-wheat hummus wrap stuffed with grated carrots, cucumber, salad greens, and sprouts.",
+      "dinner": "Firm baked sesame tofu cubes mixed with steamed peas, wild mushrooms, and wild rice.",
+      "snacks": "A small peach or unskinned pear.",
+      "dietaryFocus": "Heart-healthy plant nutrition"
+    },
+    {
+      "day": "Saturday",
+      "breakfast": "Low-carb oat flour pancakes topped with standard berries (no maple syrup).",
+      "lunch": "Smashed chickpea wrap with sliced tomatoes, green leaf lettuce, and raw bell pepper sides.",
+      "dinner": "Broiled tilapia fillets seasoned with garlic and dill, paired with steamed green beans.",
+      "snacks": "Unsalted dry-roasted pistachios (approx 15 units).",
+      "dietaryFocus": "Controlled glucose and low fat"
+    },
+    {
+      "day": "Sunday",
+      "breakfast": "Tofu scramble with spinach, bell peppers, and turmeric.",
+      "lunch": "Hearty chunky vegetable soup (tomatoes, carrots, celery, spinach) with secondary protein chunks.",
+      "dinner": "Grilled shrimp skewers seasoned with lemon juice and parsley, served over baby zucchini noodles.",
+      "snacks": "Handful of roasted pumpkin seeds.",
+      "dietaryFocus": "Ultra-low carb & clean keto friendly"
+    }
+  ],
+  "memories": [
+    "Grandma Eleanor prefers morning doctor appointments due to evening tiredness.",
+    "Dad Robert is diabetic and must strictly monitor carbohydrate and sugar intakes.",
+    "Mom Linda has a documented severe allergy to penicillin."
+  ]
+}
