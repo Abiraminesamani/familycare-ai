@@ -6,7 +6,10 @@
       "name": "Metformin",
       "dosage": "500mg",
       "frequency": "Twice daily",
-      "times": ["08:00", "20:00"],
+      "times": [
+        "08:00",
+        "20:00"
+      ],
       "instructions": "Take with breakfast and dinner. Do not crush. Helps control blood sugar levels.",
       "refillDue": "2026-07-15",
       "stock": 14,
@@ -23,7 +26,9 @@
       "name": "Lisinopril",
       "dosage": "10mg",
       "frequency": "Once daily",
-      "times": ["08:00"],
+      "times": [
+        "08:00"
+      ],
       "instructions": "Take in the morning on an empty stomach. Monitor blood pressure weekly to check compliance.",
       "refillDue": "2026-07-08",
       "stock": 45,
@@ -39,10 +44,12 @@
       "name": "Atorvastatin",
       "dosage": "20mg",
       "frequency": "Once daily",
-      "times": ["21:30"],
+      "times": [
+        "21:30"
+      ],
       "instructions": "Take at bedtime. Avoid grapefruit juice as it increases active concentration.",
-      "refillDue": "2026-06-28",
-      "stock": 4,
+      "refillDue": "2026-07-24",
+      "stock": 30,
       "maxStock": 30,
       "adherence": {
         "2026-06-21_21:30": true,
